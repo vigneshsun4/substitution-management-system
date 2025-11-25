@@ -1,0 +1,328 @@
+class,section,day,period,subject,actual_tid
+11,A,Mon,1,Physics,T006
+11,A,Mon,2,Chemistry,T010
+11,A,Mon,3,Math,T041
+11,A,Mon,4,English,T046
+11,A,Mon,5,Biology,T011
+11,A,Mon,6,Computer Science,T005
+11,A,Mon,7,History,T008
+11,A,Mon,8,French,T017
+11,A,Tue,1,Physics,T006
+11,A,Tue,2,Chemistry,T010
+11,A,Tue,3,Math,T041
+11,A,Tue,4,English,T046
+11,A,Tue,5,Biology,T011
+11,A,Tue,6,Computer Science,T005
+11,A,Tue,7,History,T008
+11,A,Tue,8,French,T017
+11,A,Wed,1,Physics,T006
+11,A,Wed,2,Chemistry,T010
+11,A,Wed,3,Math,T041
+11,A,Wed,4,English,T046
+11,A,Wed,5,Biology,T011
+11,A,Wed,6,Computer Science,T005
+11,A,Wed,7,History,T008
+11,A,Wed,8,French,T017
+11,A,Thu,1,Physics,T006
+11,A,Thu,2,Chemistry,T010
+11,A,Thu,3,Math,T041
+11,A,Thu,4,English,T046
+11,A,Thu,5,Biology,T011
+11,A,Thu,6,Computer Science,T005
+11,A,Thu,7,History,T008
+11,A,Thu,8,French,T017
+11,A,Fri,1,Physics,T006
+11,A,Fri,2,Chemistry,T010
+11,A,Fri,3,Math,T041
+11,A,Fri,4,English,T046
+11,A,Fri,5,Biology,T011
+11,A,Fri,6,Computer Science,T005
+11,A,Fri,7,History,T008
+11,A,Fri,8,French,T017
+
+11,B,Mon,1,Physics,T021
+11,B,Mon,2,Chemistry,T027
+11,B,Mon,3,Math,T032
+11,B,Mon,4,English,T033
+11,B,Mon,5,Biology,T036
+11,B,Mon,6,Computer Science,T024
+11,B,Mon,7,History,T026
+11,B,Mon,8,French,T034
+11,B,Tue,1,Physics,T021
+11,B,Tue,2,Chemistry,T027
+11,B,Tue,3,Math,T032
+11,B,Tue,4,English,T033
+11,B,Tue,5,Biology,T036
+11,B,Tue,6,Computer Science,T024
+11,B,Tue,7,History,T026
+11,B,Tue,8,French,T034
+11,B,Wed,1,Physics,T021
+11,B,Wed,2,Chemistry,T027
+11,B,Wed,3,Math,T032
+11,B,Wed,4,English,T033
+11,B,Wed,5,Biology,T036
+11,B,Wed,6,Computer Science,T024
+11,B,Wed,7,History,T026
+11,B,Wed,8,French,T034
+11,B,Thu,1,Physics,T021
+11,B,Thu,2,Chemistry,T027
+11,B,Thu,3,Math,T032
+11,B,Thu,4,English,T033
+11,B,Thu,5,Biology,T036
+11,B,Thu,6,Computer Science,T024
+11,B,Thu,7,History,T026
+11,B,Thu,8,French,T034
+11,B,Fri,1,Physics,T021
+11,B,Fri,2,Chemistry,T027
+11,B,Fri,3,Math,T032
+11,B,Fri,4,English,T033
+11,B,Fri,5,Biology,T036
+11,B,Fri,6,Computer Science,T024
+11,B,Fri,7,History,T026
+11,B,Fri,8,French,T034
+
+11,C,Mon,1,Physics,T031
+11,C,Mon,2,Chemistry,T045
+11,C,Mon,3,Math,T041
+11,C,Mon,4,English,T002
+11,C,Mon,5,Biology,T011
+11,C,Mon,6,Computer Science,T013
+11,C,Mon,7,History,T008
+11,C,Mon,8,French,T017
+11,C,Tue,1,Physics,T031
+11,C,Tue,2,Chemistry,T045
+11,C,Tue,3,Math,T041
+11,C,Tue,4,English,T002
+11,C,Tue,5,Biology,T011
+11,C,Tue,6,Computer Science,T013
+11,C,Tue,7,History,T008
+11,C,Tue,8,French,T017
+11,C,Wed,1,Physics,T031
+11,C,Wed,2,Chemistry,T045
+11,C,Wed,3,Math,T041
+11,C,Wed,4,English,T002
+11,C,Wed,5,Biology,T011
+11,C,Wed,6,Computer Science,T013
+11,C,Wed,7,History,T008
+11,C,Wed,8,French,T017
+11,C,Thu,1,Physics,T031
+11,C,Thu,2,Chemistry,T045
+11,C,Thu,3,Math,T041
+11,C,Thu,4,English,T002
+11,C,Thu,5,Biology,T011
+11,C,Thu,6,Computer Science,T013
+11,C,Thu,7,History,T008
+11,C,Thu,8,French,T017
+11,C,Fri,1,Physics,T031
+11,C,Fri,2,Chemistry,T045
+11,C,Fri,3,Math,T041
+11,C,Fri,4,English,T002
+11,C,Fri,5,Biology,T011
+11,C,Fri,6,Computer Science,T013
+11,C,Fri,7,History,T008
+11,C,Fri,8,French,T017
+
+11,D,Mon,1,Physics,T043
+11,D,Mon,2,Chemistry,T035
+11,D,Mon,3,Math,T025
+11,D,Mon,4,English,T046
+11,D,Mon,5,Biology,T028
+11,D,Mon,6,Computer Science,T037
+11,D,Mon,7,History,T008
+11,D,Mon,8,French,T017
+11,D,Tue,1,Physics,T043
+11,D,Tue,2,Chemistry,T035
+11,D,Tue,3,Math,T025
+11,D,Tue,4,English,T046
+11,D,Tue,5,Biology,T028
+11,D,Tue,6,Computer Science,T037
+11,D,Tue,7,History,T008
+11,D,Tue,8,French,T017
+11,D,Wed,1,Physics,T043
+11,D,Wed,2,Chemistry,T035
+11,D,Wed,3,Math,T025
+11,D,Wed,4,English,T046
+11,D,Wed,5,Biology,T028
+11,D,Wed,6,Computer Science,T037
+11,D,Wed,7,History,T008
+11,D,Wed,8,French,T017
+11,D,Thu,1,Physics,T043
+11,D,Thu,2,Chemistry,T035
+11,D,Thu,3,Math,T025
+11,D,Thu,4,English,T046
+11,D,Thu,5,Biology,T028
+11,D,Thu,6,Computer Science,T037
+11,D,Thu,7,History,T008
+11,D,Thu,8,French,T017
+11,D,Fri,1,Physics,T043
+11,D,Fri,2,Chemistry,T035
+11,D,Fri,3,Math,T025
+11,D,Fri,4,English,T046
+11,D,Fri,5,Biology,T028
+11,D,Fri,6,Computer Science,T037
+11,D,Fri,7,History,T008
+11,D,Fri,8,French,T017
+
+12,A,Mon,1,Math,T041
+12,A,Mon,2,Physics,T049
+12,A,Mon,3,Chemistry,T045
+12,A,Mon,4,English,T033
+12,A,Mon,5,Business Studies,T040
+12,A,Mon,6,Economics,T030
+12,A,Mon,7,Computer Science,T005
+12,A,Mon,8,Accountancy,T029
+12,A,Tue,1,Math,T041
+12,A,Tue,2,Physics,T049
+12,A,Tue,3,Chemistry,T045
+12,A,Tue,4,English,T033
+12,A,Tue,5,Business Studies,T040
+12,A,Tue,6,Economics,T030
+12,A,Tue,7,Computer Science,T005
+12,A,Tue,8,Accountancy,T029
+12,A,Wed,1,Math,T041
+12,A,Wed,2,Physics,T049
+12,A,Wed,3,Chemistry,T045
+12,A,Wed,4,English,T033
+12,A,Wed,5,Business Studies,T040
+12,A,Wed,6,Economics,T030
+12,A,Wed,7,Computer Science,T005
+12,A,Wed,8,Accountancy,T029
+12,A,Thu,1,Math,T041
+12,A,Thu,2,Physics,T049
+12,A,Thu,3,Chemistry,T045
+12,A,Thu,4,English,T033
+12,A,Thu,5,Business Studies,T040
+12,A,Thu,6,Economics,T030
+12,A,Thu,7,Computer Science,T005
+12,A,Thu,8,Accountancy,T029
+12,A,Fri,1,Math,T041
+12,A,Fri,2,Physics,T049
+12,A,Fri,3,Chemistry,T045
+12,A,Fri,4,English,T033
+12,A,Fri,5,Business Studies,T040
+12,A,Fri,6,Economics,T030
+12,A,Fri,7,Computer Science,T005
+12,A,Fri,8,Accountancy,T029
+
+12,B,Mon,1,Math,T009
+12,B,Mon,2,Physics,T021
+12,B,Mon,3,Chemistry,T010
+12,B,Mon,4,English,T014
+12,B,Mon,5,Accountancy,T029
+12,B,Mon,6,Economics,T030
+12,B,Mon,7,Computer Science,T024
+12,B,Mon,8,Business Studies,T040
+12,B,Tue,1,Math,T009
+12,B,Tue,2,Physics,T021
+12,B,Tue,3,Chemistry,T010
+12,B,Tue,4,English,T014
+12,B,Tue,5,Accountancy,T029
+12,B,Tue,6,Economics,T030
+12,B,Tue,7,Computer Science,T024
+12,B,Tue,8,Business Studies,T040
+12,B,Wed,1,Math,T009
+12,B,Wed,2,Physics,T021
+12,B,Wed,3,Chemistry,T010
+12,B,Wed,4,English,T014
+12,B,Wed,5,Accountancy,T029
+12,B,Wed,6,Economics,T030
+12,B,Wed,7,Computer Science,T024
+12,B,Wed,8,Business Studies,T040
+12,B,Thu,1,Math,T009
+12,B,Thu,2,Physics,T021
+12,B,Thu,3,Chemistry,T010
+12,B,Thu,4,English,T014
+12,B,Thu,5,Accountancy,T029
+12,B,Thu,6,Economics,T030
+12,B,Thu,7,Computer Science,T024
+12,B,Thu,8,Business Studies,T040
+12,B,Fri,1,Math,T009
+12,B,Fri,2,Physics,T021
+12,B,Fri,3,Chemistry,T010
+12,B,Fri,4,English,T014
+12,B,Fri,5,Accountancy,T029
+12,B,Fri,6,Economics,T030
+12,B,Fri,7,Computer Science,T024
+12,B,Fri,8,Business Studies,T040
+
+12,C,Mon,1,Math,T016
+12,C,Mon,2,Physics,T006
+12,C,Mon,3,Chemistry,T027
+12,C,Mon,4,English,T046
+12,C,Mon,5,Computer Science,T024
+12,C,Mon,6,Business Studies,T040
+12,C,Mon,7,Economics,T030
+12,C,Mon,8,Accountancy,T029
+12,C,Tue,1,Math,T016
+12,C,Tue,2,Physics,T006
+12,C,Tue,3,Chemistry,T027
+12,C,Tue,4,English,T046
+12,C,Tue,5,Computer Science,T024
+12,C,Tue,6,Business Studies,T040
+12,C,Tue,7,Economics,T030
+12,C,Tue,8,Accountancy,T029
+12,C,Wed,1,Math,T016
+12,C,Wed,2,Physics,T006
+12,C,Wed,3,Chemistry,T027
+12,C,Wed,4,English,T046
+12,C,Wed,5,Computer Science,T024
+12,C,Wed,6,Business Studies,T040
+12,C,Wed,7,Economics,T030
+12,C,Wed,8,Accountancy,T029
+12,C,Thu,1,Math,T016
+12,C,Thu,2,Physics,T006
+12,C,Thu,3,Chemistry,T027
+12,C,Thu,4,English,T046
+12,C,Thu,5,Computer Science,T024
+12,C,Thu,6,Business Studies,T040
+12,C,Thu,7,Economics,T030
+12,C,Thu,8,Accountancy,T029
+12,C,Fri,1,Math,T016
+12,C,Fri,2,Physics,T006
+12,C,Fri,3,Chemistry,T027
+12,C,Fri,4,English,T046
+12,C,Fri,5,Computer Science,T024
+12,C,Fri,6,Business Studies,T040
+12,C,Fri,7,Economics,T030
+12,C,Fri,8,Accountancy,T029
+
+12,D,Mon,1,Math,T032
+12,D,Mon,2,Physics,T043
+12,D,Mon,3,Chemistry,T035
+12,D,Mon,4,English,T046
+12,D,Mon,5,Computer Science,T047
+12,D,Mon,6,Economics,T030
+12,D,Mon,7,Business Studies,T040
+12,D,Mon,8,Accountancy,T029
+12,D,Tue,1,Math,T032
+12,D,Tue,2,Physics,T043
+12,D,Tue,3,Chemistry,T035
+12,D,Tue,4,English,T046
+12,D,Tue,5,Computer Science,T047
+12,D,Tue,6,Economics,T030
+12,D,Tue,7,Business Studies,T040
+12,D,Tue,8,Accountancy,T029
+12,D,Wed,1,Math,T032
+12,D,Wed,2,Physics,T043
+12,D,Wed,3,Chemistry,T035
+12,D,Wed,4,English,T046
+12,D,Wed,5,Computer Science,T047
+12,D,Wed,6,Economics,T030
+12,D,Wed,7,Business Studies,T040
+12,D,Wed,8,Accountancy,T029
+12,D,Thu,1,Math,T032
+12,D,Thu,2,Physics,T043
+12,D,Thu,3,Chemistry,T035
+12,D,Thu,4,English,T046
+12,D,Thu,5,Computer Science,T047
+12,D,Thu,6,Economics,T030
+12,D,Thu,7,Business Studies,T040
+12,D,Thu,8,Accountancy,T029
+12,D,Fri,1,Math,T032
+12,D,Fri,2,Physics,T043
+12,D,Fri,3,Chemistry,T035
+12,D,Fri,4,English,T046
+12,D,Fri,5,Computer Science,T047
+12,D,Fri,6,Economics,T030
+12,D,Fri,7,Business Studies,T040
+12,D,Fri,8,Accountancy,T029
